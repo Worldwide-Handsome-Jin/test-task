@@ -15,7 +15,7 @@ docker compose up --build
 
 После запуска сервис будет доступен по адресу `http://localhost:8080`.
 
-Если `postgres` уже запускался ранее со старой схемой, пересоздай volume:
+Если `postgres` уже запускался ранее со старой схемой, пересоздайте volume:
 
 ```bash
 docker compose down -v
